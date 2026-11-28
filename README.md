@@ -50,8 +50,8 @@
 ### :zap: GitHub Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#128](https://github.com/adoptium/jmc-build/issues/128#issuecomment-6816077507) in [adoptium/jmc-build](https://github.com/adoptium/jmc-build)
-2. 🔒 Closed issue [#128](https://github.com/adoptium/jmc-build/issues/128) in [adoptium/jmc-build](https://github.com/adoptium/jmc-build)
+1. 🎉 Merged PR [#330](https://github.com/xmldb-org/xmldb-grpc-server-mock/pull/330) in [xmldb-org/xmldb-grpc-server-mock](https://github.com/xmldb-org/xmldb-grpc-server-mock)
+2. 💪 Opened PR [#330](https://github.com/xmldb-org/xmldb-grpc-server-mock/pull/330) in [xmldb-org/xmldb-grpc-server-mock](https://github.com/xmldb-org/xmldb-grpc-server-mock)
 3. 🗣 Commented on [#2500](https://github.com/TweetWallFX/TweetwallFX/pull/2500#issuecomment-6749956493) in [TweetWallFX/TweetwallFX](https://github.com/TweetWallFX/TweetwallFX)
 4. 🗣 Commented on [#2497](https://github.com/TweetWallFX/TweetwallFX/pull/2497#issuecomment-6686573023) in [TweetWallFX/TweetwallFX](https://github.com/TweetWallFX/TweetwallFX)
 5. 🗣 Commented on [#2496](https://github.com/TweetWallFX/TweetwallFX/pull/2496#issuecomment-6686413544) in [TweetWallFX/TweetwallFX](https://github.com/TweetWallFX/TweetwallFX)
