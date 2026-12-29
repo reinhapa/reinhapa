@@ -50,11 +50,11 @@
 ### :zap: GitHub Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1262](https://github.com/izpack/izpack/pull/1262) in [izpack/izpack](https://github.com/izpack/izpack)
-2. ℹ️ Labeled PR [#1262](https://github.com/izpack/izpack/pull/1262) in [izpack/izpack](https://github.com/izpack/izpack)
-3. 💪 Opened PR [#1262](https://github.com/izpack/izpack/pull/1262) in [izpack/izpack](https://github.com/izpack/izpack)
-4. ℹ️ Assigned PR [#1262](https://github.com/izpack/izpack/pull/1262) in [izpack/izpack](https://github.com/izpack/izpack)
-5. 🎉 Merged PR [#127](https://github.com/reinhapa/Sandbox/pull/127) in [reinhapa/Sandbox](https://github.com/reinhapa/Sandbox)
+1. 🎉 Merged PR [#1264](https://github.com/izpack/izpack/pull/1264) in [izpack/izpack](https://github.com/izpack/izpack)
+2. 💪 Opened PR [#1265](https://github.com/izpack/izpack/pull/1265) in [izpack/izpack](https://github.com/izpack/izpack)
+3. ℹ️ Assigned PR [#1264](https://github.com/izpack/izpack/pull/1264) in [izpack/izpack](https://github.com/izpack/izpack)
+4. 💪 Opened PR [#1264](https://github.com/izpack/izpack/pull/1264) in [izpack/izpack](https://github.com/izpack/izpack)
+5. 🎉 Merged PR [#1260](https://github.com/izpack/izpack/pull/1260) in [izpack/izpack](https://github.com/izpack/izpack)
 <!--END_SECTION:activity-->
 
 <!--
