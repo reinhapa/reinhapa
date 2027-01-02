@@ -50,11 +50,11 @@
 ### :zap: GitHub Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1264](https://github.com/izpack/izpack/pull/1264) in [izpack/izpack](https://github.com/izpack/izpack)
-2. 💪 Opened PR [#1265](https://github.com/izpack/izpack/pull/1265) in [izpack/izpack](https://github.com/izpack/izpack)
-3. ℹ️ Assigned PR [#1264](https://github.com/izpack/izpack/pull/1264) in [izpack/izpack](https://github.com/izpack/izpack)
-4. 💪 Opened PR [#1264](https://github.com/izpack/izpack/pull/1264) in [izpack/izpack](https://github.com/izpack/izpack)
-5. 🎉 Merged PR [#1260](https://github.com/izpack/izpack/pull/1260) in [izpack/izpack](https://github.com/izpack/izpack)
+1. 🎉 Merged PR [#1267](https://github.com/izpack/izpack/pull/1267) in [izpack/izpack](https://github.com/izpack/izpack)
+2. 💪 Opened PR [#1267](https://github.com/izpack/izpack/pull/1267) in [izpack/izpack](https://github.com/izpack/izpack)
+3. 🎉 Merged PR [#1265](https://github.com/izpack/izpack/pull/1265) in [izpack/izpack](https://github.com/izpack/izpack)
+4. 🎉 Merged PR [#1264](https://github.com/izpack/izpack/pull/1264) in [izpack/izpack](https://github.com/izpack/izpack)
+5. 💪 Opened PR [#1265](https://github.com/izpack/izpack/pull/1265) in [izpack/izpack](https://github.com/izpack/izpack)
 <!--END_SECTION:activity-->
 
 <!--
